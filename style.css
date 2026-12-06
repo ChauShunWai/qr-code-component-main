@@ -1,4 +1,5 @@
 @import "./fonts.css";
+@import "./reset.css";
 
 :root {
   /* color */
@@ -41,4 +42,47 @@
 
 .attribution a {
   color: hsl(228, 45%, 44%);
+}
+
+body {
+  background-color: var(--slate-300);
+}
+
+main {
+  height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  align-items: center;
+}
+
+article {
+  background-color: var(--white);
+  border-radius: 20px;
+  inline-size: 320px;
+}
+
+figure {
+  margin: var(--spacing-200) var(--spacing-200) var(--spacing-500);
+
+  img {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+  }
+
+  figcaption {
+    text-align: center;
+    padding-inline: var(--spacing-200);
+
+    h1 {
+      color: var(--slate-900);
+      margin-block: var(--spacing-300) var(--spacing-200);
+    }
+
+    p {
+      color: var(--slate-500);
+      margin-block: var(--spacing-200) var(--spacing-300);
+    }
+  }
 }
