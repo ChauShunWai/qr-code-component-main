@@ -9,7 +9,6 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
-  - [What I learned](#what-i-learned)
 - [Author](#author)
 
 ## Overview
@@ -24,7 +23,7 @@ Mobile view:
 
 ### Links
 
-- Solution URL: [Click to Solution](hhttps://github.com/ChauShunWai/qr-code-component-main)
+- Solution URL: [Click to Solution](https://github.com/ChauShunWai/qr-code-component-main)
 - Live Site URL: [Click to Live Site](https://fascinating-cuchufli-326cc1.netlify.app/)
 
 ## My process
@@ -35,12 +34,6 @@ Mobile view:
 - CSS custom properties
 - CSS Grid
 - Logical CSS properties
-
-### What I learned
-
-- Branching, making pull request, pushing, pulling with Git.
-- Semantic HTML
-- Nesting CSS properties, CSS custom properties, logical CSS properties
 
 ## Author
 
