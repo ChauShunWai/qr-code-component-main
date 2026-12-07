@@ -51,10 +51,12 @@ body {
 
 body {
   background-color: var(--slate-300);
+  display: grid;
+  min-height: 100vh; /* fallback for dvh */
+  min-height: 100dvh;
 }
 
 main {
-  height: 100vh;
   display: grid;
   grid-template-columns: 1fr;
   justify-items: center;
