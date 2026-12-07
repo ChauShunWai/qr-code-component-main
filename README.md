@@ -9,6 +9,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
   - [Links](#links)
 - [My process](#my-process)
   - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Continued development](#continued-development)
 - [Author](#author)
 
 ## Overview
@@ -34,6 +36,14 @@ Mobile view:
 - CSS custom properties
 - CSS Grid
 - Logical CSS properties
+
+### What I learned
+
+I have never used CSS properties before. It was actually simpler than I thought. You can define it in :root or at local scope for just that specific selectors and **BOOM**, your value is reusable now. And when you decide to change the value eventually, you only need to change it once instead of all over the place.
+
+### Continued development
+
+Considering this challenge is newbie level, I don't see much space to polish for this project. I could maybe make the card responsive later instead of following the instructions and hard code the width of the card. Maybe, I can change it to another QR code and link it to my own URLs, like my GitHub profile, my Linkedin, or my Frontend Mentor profile. Sounds pretty doable to me.
 
 ## Author
 
