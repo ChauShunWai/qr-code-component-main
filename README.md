@@ -39,7 +39,9 @@ Mobile view:
 
 ### What I learned
 
-I have never used CSS properties before. It was actually simpler than I thought. You can define it in :root or at local scope for just that specific selectors and **BOOM**, your value is reusable now. And when you decide to change the value eventually, you only need to change it once instead of all over the place.
+I have never used CSS custom properties before. It was actually simpler than I thought. You can define it in :root or at local scope for just that specific selectors and **BOOM**, your value is reusable now. And when you decide to change the value eventually, you only need to change it once instead of all over the place.
+
+Also, this is my first time using logical properties. I have been using width and height for a long time but the others' suggestions were right: There are other writing system in this world. Some might use top to bottom writing system. Some might use Right to Left writing system. If we hard-coded margin-left or height or width, changing to another writing system might completely break our layout. Logical properties are definitely more bulletproof since the direction of margin or width or height are more flexible and fluid depending on how you define the flowing direction.
 
 ### Continued development
 
